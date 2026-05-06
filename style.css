@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+.weather-app{
+    background-color: aliceblue;
+    max-width: 600px;
+    margin: 50px auto;
+    border-radius: 1.75rem;
+    padding: 30px;
+}
+
+.search-form{
+    display: flex;
+    justify-content: center;
+  
+}
+input{
+    flex: 1;
+    width: 90%;
+    padding: 15px;
+    border-radius: 1.5rem;
+    border: 1px solid rgb(117, 195, 234);
+    font-size: 1rem;
+    
+
+
+}
+button{
+        background-color:#3498DB;
+        color: white;
+        border-radius: 0.7rem;
+        padding: 7px;
+        border: none;
+        margin-left: 6px;
+        transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #2980B9;
+}
+.city-date-section{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.city-date-section .city{
+    font-size: 2rem;
+    opacity: 0.8;
+}
+.city-date-section .date{
+    font-size: 1rem;
+    opacity: 0.8;
+    color: rgb(37, 41, 43);
+}
+.temperture-info{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.temperture-info .temp{
+    font-size: 6rem;
+    opacity: 0.8;   
+}
+.temperture-info .description{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+.temperture-info .description i{
+    font-size: 1.7rem;
+}
+.temperture-info .description span{
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+.additinal-info{
+    margin-top: 20px;
+    display: flex;
+
+justify-content: space-around;
+
+}
+ .additinal-info .wind-info, .visibilty-info, .humidity-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+    gap: 5px;
+    background-color: rgb(246, 244, 242);
+    width: 120px;
+    border-radius: 15px;
+
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+.additinal-info .material-icons{
+    font-size: 2rem;
+    color: rgb(13, 20, 23);
+}
+.wind-info div, .visibilty-info div, .humidity-info div{
+    text-align: center;
+    opacity: 0.8;
+}
